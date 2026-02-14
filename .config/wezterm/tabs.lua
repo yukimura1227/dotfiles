@@ -31,7 +31,7 @@ local function detectIcon(foregroundProcessName)
     docker  = wezterm.nerdfonts.dev_docker,
   }
   local processName = basename(foregroundProcessName)
-  icon = nerdIconsMapping[processName]
+  local icon = nerdIconsMapping[processName]
   if icon then
     return icon .. ' '
   else
@@ -39,7 +39,7 @@ local function detectIcon(foregroundProcessName)
   end
 end
 
-function tabTitle(tab)
+local function tabTitle(tab)
   local icon = detectIcon(tab.active_pane.foreground_process_name)
   local processName = basename(tab.active_pane.foreground_process_name)
   local tabText = (tab.tab_index+1) .. ':  ' .. icon .. '  ' .. processName
