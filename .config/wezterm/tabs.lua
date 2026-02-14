@@ -58,15 +58,15 @@ wezterm.on('format-tab-title', function(tab, tabs, panes, config, hover, maxWidt
       foreground      = '#FFFFFF'
     end
 
-    local tabTitle = tabTitle(tab)
-    tabTitle = wezterm.truncate_right(tabTitle, maxWidth)
+    local title = tabTitle(tab)
+    title = wezterm.truncate_right(title, maxWidth)
 
     return {
       { Background = { Color = edge_background } },
       { Foreground = { Color = edge_foreground } },
       { Background = { Color = background } },
       { Foreground = { Color = foreground } },
-      { Text = tabTitle },
+      { Text = title },
     }
   end
 )
