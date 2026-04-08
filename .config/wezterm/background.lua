@@ -51,6 +51,8 @@ wezterm.on('user-var-changed', function(window, pane, name, value)
       repeat_y = 'NoRepeat',
       horizontal_align = 'Right',
       vertical_align = 'Top',
+      width = '30%',
+      height = '30%',
     },
   }
   window:set_config_overrides(overrides)
