@@ -22,12 +22,12 @@ config.window_decorations = "RESIZE"
 config.window_frame = {
   active_titlebar_bg = 'none',
 }
-config.window_background_opacity = 0.95
 config.macos_window_background_blur = 30
 
 overrideConfig(config, require('font'))
 overrideConfig(config, require('color'))
 overrideConfig(config, require('keys'))
+overrideConfig(config, require('background'))
 
 -- イベントハンドラ登録のみ（戻り値なし）
 require('right-status')
