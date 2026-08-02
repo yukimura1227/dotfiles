@@ -20,7 +20,7 @@ cask 'google-earth-pro'
 cask 'google-japanese-ime'
 cask 'karabiner-elements'
 cask 'keycastr'
-cask 'kindle'
+# cask 'kindle' # NOTE: 2026/08 Homebrewから削除済み。Mac App Store専用になったため mas 'Kindle', id: 302584613 で入れる
 cask 'macvim-app'
 cask 'ngrok'
 cask 'notion'
