@@ -16,5 +16,8 @@
   "effortLevel": "xhigh",
   "tui": "fullscreen",
   "skipWorkflowUsageWarning": true,
-  "model": "claude-fable-5[1m]"
+  "model": "claude-fable-5[1m]",
+  "env": {
+    "CLAUDE_CODE_DISABLE_MOUSE_CLICKS": "1"
+  }
 }
