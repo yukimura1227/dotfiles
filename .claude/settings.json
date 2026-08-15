@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": []
+  },
+  "skillOverrides": {
+    "agents-sdk": "off",
+    "cloudflare-email-service": "off",
+    "cloudflare-one": "off",
+    "cloudflare-one-migrations": "off",
+    "durable-objects": "off",
+    "sandbox-sdk": "off",
+    "turnstile-spin": "off",
+    "web-perf": "off",
+    "find-skills": "off"
+  },
+  "effortLevel": "xhigh",
+  "tui": "fullscreen",
+  "skipWorkflowUsageWarning": true,
+  "model": "claude-fable-5[1m]"
+}

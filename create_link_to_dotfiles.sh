@@ -40,6 +40,9 @@ createSymbolicLinkIfNotExist ~/dotfiles/.config/lazygit ~/.config/lazygit
 createSymbolicLinkIfNotExist ~/dotfiles/.config/mise ~/.config/mise
 createSymbolicLinkIfNotExist ~/dotfiles/.config/yazi ~/.config/yazi
 
+mkdir -p ~/.claude
+createSymbolicLinkIfNotExist ~/dotfiles/.claude/settings.json ~/.claude/settings.json
+
 mkdir -p ~/.nodebrew/src
 
 mkdir -p ~/backup
