@@ -1,5 +1,5 @@
 return {
-  color_scheme = 'Catppuccin Mocha',
+  color_scheme = 'Catppuccin Frappe',
   colors = {
     split = 'violet',
     tab_bar = {
