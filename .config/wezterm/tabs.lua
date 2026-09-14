@@ -4,7 +4,16 @@ local function basename(s)
   return string.gsub(s, "(.*[/\\])(.*)", "%2")
 end
 
-local function detectIcon(foregroundProcessName)
+-- NOTE: unix domain などマルチプレクサ経由のペインでは foreground_process_name が空になるため、
+-- mux server 側で決まるペインタイトル（シェルが上書きしなければプロセス名）で代用する
+local function getProcessName(pane)
+  if pane.foreground_process_name ~= '' then
+    return basename(pane.foreground_process_name)
+  end
+  return pane.title
+end
+
+local function detectIcon(processName)
   local nerdIconsMapping = {
     -- editor
     Vim     = wezterm.nerdfonts.dev_vim,
@@ -30,7 +39,6 @@ local function detectIcon(foregroundProcessName)
     top     = wezterm.nerdfonts.mdi_monitor,
     docker  = wezterm.nerdfonts.dev_docker,
   }
-  local processName = basename(foregroundProcessName)
   local icon = nerdIconsMapping[processName]
   if icon then
     return icon .. ' '
@@ -40,8 +48,8 @@ local function detectIcon(foregroundProcessName)
 end
 
 local function tabTitle(tab)
-  local icon = detectIcon(tab.active_pane.foreground_process_name)
-  local processName = basename(tab.active_pane.foreground_process_name)
+  local processName = getProcessName(tab.active_pane)
+  local icon = detectIcon(processName)
   local tabText = (tab.tab_index+1) .. ':  ' .. icon .. '  ' .. processName
   return tabText
 end

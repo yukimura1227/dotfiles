@@ -28,6 +28,7 @@ overrideConfig(config, require('font'))
 overrideConfig(config, require('color'))
 overrideConfig(config, require('keys'))
 overrideConfig(config, require('background'))
+overrideConfig(config, require('mux'))
 
 -- イベントハンドラ登録のみ（戻り値なし）
 require('right-status')
